@@ -3,7 +3,7 @@
 Interaktive Liturgie der äthiopisch-orthodoxen Kirche (Anaphora der Apostel) mit **Ge'ez**, **Amharisch** und **Deutsch**, im Stil der Gemeinde-PowerPoint.
 Ein Wort antippen zeigt seine Bedeutung und das passende deutsche Wort. Blau ist alles, was die Gemeinde gemeinsam spricht.
 
-**Webseite öffnen:** `index.html` (über GitHub Pages). Nach dem ersten Öffnen über „Zum Home-Bildschirm“ speichern – dann funktioniert sie auch ohne Internet.
+**Webseite öffnen:** `index.html` (über GitHub Pages) – Sonntags-Fassung mit „Einstellungen“ und „Ergänzungen“. Die einfache Fassung ohne Ergänzungen liegt in `wort-fuer-wort.html`. Nach dem ersten Öffnen über „Zum Home-Bildschirm“ speichern – dann funktioniert sie auch ohne Internet.
 
 ## Wörterlisten
 
